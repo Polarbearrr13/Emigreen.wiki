@@ -1,0 +1,1 @@
+At the end of the [Nox Reduction](https://www.emigreen.eu/solutions/nox-reduction-the-scr-technology/), the purified exhaust gasses are sent to the boiler or condenser or other equipment, or discharged into the atmosphere.
